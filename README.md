@@ -2,13 +2,37 @@
 
 # /handshake
 
-**Any LLM. Any UI. One source of truth.**
+**Bring your own AI. Work together.**
 
 Handshake is a lightweight framework for **interoperable collaboration**. People and their AI agents can pick up each other’s work across tools and organizations while keeping private conversations local.
 
 **AI² · Association for Industrial AI** &nbsp; / &nbsp; [Digital Reasoning Thread expert group](https://www.industrial-ai-network.com/expert-groups/digital-reasoning-thread) &nbsp; / &nbsp; Working draft 0.1
 
-[Join the project](HANDSHAKE.md) · [Try the example](examples/cooling-bracket/HANDSHAKE.md) · [Read the skill](skills/handshake/SKILL.md) · [Start your own workspace](templates/HANDSHAKE.md)
+[Start with one file](templates/HANDSHAKE.md) · [Read the skill](skills/handshake/SKILL.md) · [Try the example](examples/cooling-bracket/HANDSHAKE.md)
+
+## 1. Start a project with one file
+
+Copy the [blank agreement](templates/HANDSHAKE.md) into a chat or folder. With the skill loaded, ask for `/handshake setup` in a host that supports slash commands. Otherwise paste this prompt with the template.
+
+```text
+Start a new project from the blank template. Skip the demo and contributor workspace.
+Ask up to three questions about our goal, people and decision owner, and AI permissions.
+Draft one HANDSHAKE.md with the first task and an update section inside it.
+Ask me to review it and choose file only, human setup or AI setup.
+Wait for my approval before making any workspace changes.
+```
+
+The agreement works on its own. Share the latest copy as Markdown, plain text or a readable PDF. If someone works from a snapshot, send their proposed updates back to the person maintaining the original.
+
+## 2. Choose who sets up the workspace (optional)
+
+| Your choice | What happens |
+| --- | --- |
+| Keep the file | The team records updates in HANDSHAKE.md. |
+| I'll set it up | Your assistant gives you a checklist and text to paste. You create the workspace. |
+| Let my AI set it up | You approve the location, audience and changes. Your assistant sets up what it can, checks the result and reports anything left to do. |
+
+[Notion is our suggested example](docs/workspaces.md). Trello, SharePoint, Excel, Slack, a Git repository or a shared folder work too. Keep one current record wherever you choose to work.
 
 ## Why we need it
 
@@ -20,9 +44,9 @@ Take a design review. The drawing says **7 mm**. An engineer proposes **9 mm** i
 
 ## How it works
 
-**Federated responsibility.** Each team chooses its own tools and controls what its agents can do. The participants agree on who owns each step, what evidence to share and which decisions require human approval.
+**Who decides?** Each team chooses its own tools and controls what its agents can do. The participants agree on who owns each step, what evidence to share and which decisions require human approval.
 
-**Headless collaboration.** A chat assistant, an engineering tool and a scheduled agent can work from the same agreement and task history. Each host provides its own interface, access controls and automation. The shared format is readable Markdown.
+**Which tools can we use?** A chat assistant, an engineering tool and a scheduled agent can work from the same agreement and task history. Each host provides its own interface, access controls and automation. The shared format is readable Markdown.
 
 **One source of truth for the handoff.** The team maintains one authoritative record of proposals, checks, decisions and next steps. It points to the current drawing in the engineering system. The drawing stays there, and private chats stay with their owners.
 
@@ -52,13 +76,7 @@ Draft your reply for THREAD.md.
 
 **Check the result.** The supplier should find the 9 mm proposal, compare it with the 8 mm process minimum and leave release approval with the human reviewer. A third assistant can join with the same files. [See the worked example and a conflicting update](docs/walkthrough.md).
 
-## One entry point
-
-```text
-/handshake https://github.com/association-industrial-ai/handshake/blob/main/HANDSHAKE.md
-```
-
-This is the intended interaction in a host that has registered the skill as a slash command. For a host with local skill support, register the entire [handshake folder](skills/handshake/) in its skills directory. A plain chat can use the prompts above. A link only works if the assistant already has access to the workspace.
+## Optional files for larger projects
 
 | What travels | Where it lives | Who maintains it |
 | --- | --- | --- |
@@ -68,11 +86,9 @@ This is the intended interaction in a host that has registered the skill as a sl
 
 The files work in a shared folder or Git repository. The same structure can live in a [shared workspace such as Notion](docs/workspaces.md). Assistants collaborate asynchronously through records. Each host controls access and execution. There is no background agent, automatic sync or built-in identity verification.
 
-## Start a project
+## Optional offline preview
 
-1. Copy the two [templates](templates/) to a workspace you control. Fill in the scope, roles, permissions and first task.
-2. Share only the material each participant is allowed to see. Review the [skill](skills/handshake/SKILL.md) and give each assistant the same approved version.
-3. Ask the next assistant to join in a fresh session. Check whether it can identify the current task, evidence and decision owner without a private transcript.
+The Python helper expects a separate [THREAD.md](templates/THREAD.md) alongside HANDSHAKE.md. The single-file setup needs no helper. The repository's [own agreement](HANDSHAKE.md) is for contributors.
 
 With Python 3.10+ you can also preview a handoff offline. No packages, network or model credentials are required.
 
