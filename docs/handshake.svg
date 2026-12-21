@@ -1,33 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">/handshake · Interoperable Collaboration</title>
-<desc id="desc">Design proposes, the supplier reviews and a human decides. Each role uses its own tools with one shared record.</desc>
-<rect width="1200" height="360" rx="18" fill="#101825"/>
-<g font-family="DejaVu Sans, sans-serif" fill="#fafbff">
-<text x="54" y="71" font-size="33" font-weight="bold"><tspan fill="#ff6858">/</tspan>handshake</text>
-<text x="55" y="162" font-size="51" font-weight="bold" letter-spacing="-2">Interoperable</text>
-<text x="55" y="222" font-size="51" font-weight="bold" letter-spacing="-2">Collaboration<tspan fill="#ff6858">.</tspan></text>
-<text x="57" y="299" font-size="21" fill="#c8d6e7">Any LLM. Any UI. One source of truth.</text>
-<g stroke="#ff6858" stroke-width="3" fill="none">
-<path d="M732 80H763Q784 80 784 101V259Q784 280 763 280H732M732 180H852"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="366" viewBox="0 0 1200 366" role="img" aria-labelledby="title desc">
+<title id="title">/handshake · Bring your own AI. Work together.</title>
+<desc id="desc">Your team shares a single HANDSHAKE.md file with its AI assistants. Optionally, set up a workspace yourself or ask your AI to do it.</desc>
+<rect width="1200" height="366" rx="18" fill="#101925"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f8fafc">
+<path d="M50 76L62 43H71L59 76Z" fill="#ff705f"/>
+<text x="74" y="72" font-size="33" font-weight="700" letter-spacing="-1">handshake</text>
+<text x="1148" y="72" text-anchor="end" font-size="33" font-weight="700">AI²</text>
+<text x="49" y="155" font-size="60" font-weight="700" letter-spacing="-2">Bring your own AI. <tspan fill="#ff7966">Work together.</tspan></text>
+<path d="M52 193H1148" stroke="#394554"/>
+<g fill="none" stroke="#ff7966" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M55 235h26l14 14v38H55z M81 235v14h14 M65 261h20 M65 272h13"/>
+<rect x="626" y="238" width="54" height="46" rx="5"/>
+<path d="M626 251h54 M643 251v33 M633 245h2 M640 245h2"/>
 </g>
-<circle cx="784" cy="180" r="8" fill="#ff6858"/>
-<g transform="translate(536 41)">
-<rect width="196" height="78" rx="10" stroke="#43536b" fill="#1b283b"/>
-<text x="19" y="31" font-size="19" font-weight="bold">Design</text>
-<text x="19" y="58" font-size="17" fill="#b9c9de">Propose</text></g>
-<g transform="translate(536 141)">
-<rect width="196" height="78" rx="10" stroke="#43536b" fill="#1b283b"/>
-<text x="19" y="31" font-size="19" font-weight="bold">Supplier</text>
-<text x="19" y="58" font-size="17" fill="#b9c9de">Review</text></g>
-<g transform="translate(536 241)">
-<rect width="196" height="78" rx="10" stroke="#43536b" fill="#1b283b"/>
-<text x="19" y="31" font-size="19" font-weight="bold">Human lead</text>
-<text x="19" y="58" font-size="17" fill="#b9c9de">Decide</text></g>
-<rect x="852" y="86" width="296" height="188" rx="12" fill="#f3f6fa"/>
-<g fill="#101825">
-<text x="876" y="129" font-size="23" font-weight="bold">Shared record</text>
-<path d="M876 148H1124" stroke="#bdccda"/>
-<text x="876" y="182" font-size="18">Agreed roles</text>
-<text x="876" y="212" font-size="18">Current evidence</text>
-<text x="876" y="242" font-size="18">Decisions &amp; next steps</text>
+<g fill="#ff9a89" font-size="16" font-weight="700" letter-spacing="2">
+<text x="120" y="241">01 / START HERE</text>
+<text x="704" y="241">02 / OPTIONAL</text>
+</g>
+<g font-size="29" font-weight="700" letter-spacing="-.5">
+<text x="120" y="280">Share one HANDSHAKE.md</text>
+<text x="704" y="280">Connect a workspace</text>
+</g>
+<g font-size="21" fill="#cbd5e1">
+<text x="120" y="315">Give every assistant the same team rules.</text>
+<text x="704" y="315">Set it up yourself or let your AI do it.</text>
 </g></g></svg>
