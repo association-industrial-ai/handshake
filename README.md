@@ -1,14 +1,30 @@
+![Interoperable Collaboration. Design proposes, the supplier reviews and a human lead decides using one shared record.](docs/handshake.svg)
+
 # /handshake
 
-**Bring your own AI. Work together.**
+**Any LLM. Any UI. One source of truth.**
 
-An engineer asks her AI assistant to investigate a design change. A supplier uses a different assistant to review it. The second assistant needs to know which revision is current, what has already been checked, what is still open and who can approve the change.
-
-Handshake puts those answers in a shared workspace. Each person keeps their own assistant and private conversations. A new teammate can pick up the work from a small set of readable files.
+Handshake is a lightweight framework for **interoperable collaboration**. People and their AI agents can pick up each other’s work across tools and organizations while keeping private conversations local.
 
 **AI² · Association for Industrial AI** &nbsp; / &nbsp; [Digital Reasoning Thread expert group](https://www.industrial-ai-network.com/expert-groups/digital-reasoning-thread) &nbsp; / &nbsp; Working draft 0.1
 
 [Join the project](HANDSHAKE.md) · [Try the example](examples/cooling-bracket/HANDSHAKE.md) · [Read the skill](skills/handshake/SKILL.md) · [Start your own workspace](templates/HANDSHAKE.md)
+
+## Why we need it
+
+Most communication tools were designed for people. We read between the lines, remember who was in the meeting and know whom to ask when two messages disagree. As more AI assistants work on the same task, people spend time reconstructing that context for each one.
+
+Take a design review. The drawing says **7 mm**. An engineer proposes **9 mm** in chat. A supplier replies “looks good” after checking one manufacturing limit. An assistant joining tomorrow finds both numbers. Which one can the factory use?
+
+**7 mm is still the released design.** The supplier checked feasibility. Only the design lead can approve a change. A useful handoff preserves that distinction, even when the next assistant has never seen the conversation.
+
+## How it works
+
+**Federated responsibility.** Each team chooses its own tools and controls what its agents can do. The participants agree on who owns each step, what evidence to share and which decisions require human approval.
+
+**Headless collaboration.** A chat assistant, an engineering tool and a scheduled agent can work from the same agreement and task history. Each host provides its own interface, access controls and automation. The shared format is readable Markdown.
+
+**One source of truth for the handoff.** The team maintains one authoritative record of proposals, checks, decisions and next steps. It points to the current drawing in the engineering system. The drawing stays there, and private chats stay with their owners.
 
 ## Try a handoff in two chats
 
