@@ -1,8 +1,6 @@
-![Interoperable Collaboration. Design proposes, the supplier reviews and a human lead decides using one shared record.](docs/handshake.svg)
+![Bring your own AI. Work together. Share HANDSHAKE.md with each assistant. Optionally, set up a workspace yourself or let your AI do it.](docs/handshake.svg)
 
 # /handshake
-
-**Bring your own AI. Work together.**
 
 Handshake is a lightweight framework for **interoperable collaboration**. People and their AI agents can pick up each other’s work across tools and organizations while keeping private conversations local.
 
