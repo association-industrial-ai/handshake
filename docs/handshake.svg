@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">/handshake · Interoperable Collaboration</title>
+<desc id="desc">Design proposes, the supplier reviews and a human decides. Each role uses its own tools with one shared record.</desc>
+<rect width="1200" height="360" rx="18" fill="#101825"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#fafbff">
+<text x="54" y="71" font-size="33" font-weight="bold"><tspan fill="#ff6858">/</tspan>handshake</text>
+<text x="55" y="162" font-size="51" font-weight="bold" letter-spacing="-2">Interoperable</text>
+<text x="55" y="222" font-size="51" font-weight="bold" letter-spacing="-2">Collaboration<tspan fill="#ff6858">.</tspan></text>
+<text x="57" y="299" font-size="21" fill="#c8d6e7">Any LLM. Any UI. One source of truth.</text>
+<g stroke="#ff6858" stroke-width="3" fill="none">
+<path d="M732 80H763Q784 80 784 101V259Q784 280 763 280H732M732 180H852"/>
+</g>
+<circle cx="784" cy="180" r="8" fill="#ff6858"/>
+<g transform="translate(536 41)">
+<rect width="196" height="78" rx="10" stroke="#43536b" fill="#1b283b"/>
+<text x="19" y="31" font-size="19" font-weight="bold">Design</text>
+<text x="19" y="58" font-size="17" fill="#b9c9de">Propose</text></g>
+<g transform="translate(536 141)">
+<rect width="196" height="78" rx="10" stroke="#43536b" fill="#1b283b"/>
+<text x="19" y="31" font-size="19" font-weight="bold">Supplier</text>
+<text x="19" y="58" font-size="17" fill="#b9c9de">Review</text></g>
+<g transform="translate(536 241)">
+<rect width="196" height="78" rx="10" stroke="#43536b" fill="#1b283b"/>
+<text x="19" y="31" font-size="19" font-weight="bold">Human lead</text>
+<text x="19" y="58" font-size="17" fill="#b9c9de">Decide</text></g>
+<rect x="852" y="86" width="296" height="188" rx="12" fill="#f3f6fa"/>
+<g fill="#101825">
+<text x="876" y="129" font-size="23" font-weight="bold">Shared record</text>
+<path d="M876 148H1124" stroke="#bdccda"/>
+<text x="876" y="182" font-size="18">Agreed roles</text>
+<text x="876" y="212" font-size="18">Current evidence</text>
+<text x="876" y="242" font-size="18">Decisions &amp; next steps</text>
+</g></g></svg>
