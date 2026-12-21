@@ -1,4 +1,4 @@
-![Bring your own AI. Work together. Share HANDSHAKE.md with each assistant. Optionally, set up a workspace yourself or let your AI do it.](docs/handshake.svg)
+![Bring your own AI. Work together. Share HANDSHAKE.md with each assistant. Optionally, set up a workspace yourself or let your AI do it.](docs/handshake-setup.svg)
 
 # /handshake
 
