@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="366" viewBox="0 0 1200 366" role="img" aria-labelledby="title desc">
+<title id="title">/handshake · Bring your own AI. Work together.</title>
+<desc id="desc">Your team shares a single HANDSHAKE.md file with its AI assistants. Optionally, set up a workspace yourself or ask your AI to do it.</desc>
+<rect width="1200" height="366" rx="18" fill="#101925"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f8fafc">
+<path d="M50 76L62 43H71L59 76Z" fill="#ff705f"/>
+<text x="74" y="72" font-size="33" font-weight="700" letter-spacing="-1">handshake</text>
+<text x="1148" y="72" text-anchor="end" font-size="33" font-weight="700">AI²</text>
+<text x="49" y="155" font-size="60" font-weight="700" letter-spacing="-2">Bring your own AI. <tspan fill="#ff7966">Work together.</tspan></text>
+<path d="M52 193H1148" stroke="#394554"/>
+<g fill="none" stroke="#ff7966" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M55 235h26l14 14v38H55z M81 235v14h14 M65 261h20 M65 272h13"/>
+<rect x="626" y="238" width="54" height="46" rx="5"/>
+<path d="M626 251h54 M643 251v33 M633 245h2 M640 245h2"/>
+</g>
+<g fill="#ff9a89" font-size="16" font-weight="700" letter-spacing="2">
+<text x="120" y="241">01 / START HERE</text>
+<text x="704" y="241">02 / OPTIONAL</text>
+</g>
+<g font-size="29" font-weight="700" letter-spacing="-.5">
+<text x="120" y="280">Share one HANDSHAKE.md</text>
+<text x="704" y="280">Connect a workspace</text>
+</g>
+<g font-size="21" fill="#cbd5e1">
+<text x="120" y="315">Give every assistant the same team rules.</text>
+<text x="704" y="315">Set it up yourself or let your AI do it.</text>
+</g></g></svg>
