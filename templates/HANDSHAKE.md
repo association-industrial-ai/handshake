@@ -1,24 +1,32 @@
 # [Project name]
 
-Agreement revision [number] · Skill [approved version] · Maintainer [person]
+Revision 1 · Draft for human review · Maintainer [person]
 
-## Shared scope
+## What are we doing?
 
-- Goal and success criteria [fill in]
-- Authorized sources and revisions [list only shared references]
-- Work log [THREAD.md](THREAD.md)
-- Private or excluded material [define explicitly]
+[First outcome and how we will know it is ready.]
 
-## Participants
+## Who does what?
 
-| Person | Assistant role | Allowed contributions | Decisions reserved for a human |
-| --- | --- | --- | --- |
-| [person] | [role] | [read, draft, append] | [scope and approver] |
+- Participants and responsibilities: [names or roles]
+- Final decision: [human owner]
+- Assistants may read shared material and draft suggestions. Additional approved actions: [none by default].
+- Keep credentials, private chats, personal memory and [project exclusions] private. Ask before publishing, deleting or changing access.
 
-## Rules
+## Where is the current record?
 
-Default to read and draft. Name who can append, reorganize, archive and resolve competing updates. Preserve earlier records. Require explicit human authorization for external communication, permission changes and deletion. Never share credentials, private conversations or personal memory.
+This file holds the agreement and updates. If the team later chooses a workspace, record its verified location here and mark exported copies as snapshots. Setup alone grants no ongoing permissions.
 
-## Reconnect
+## Current task and updates
 
-Read the current agreement and relevant task records before acting. Recheck sources and ownership before writing. If the evidence changes, flag the affected task and ask [owner] to resolve conflicts. Record updates to this agreement with date, approver, revision and summary.
+T-01 · [date] · [author] · Open
+
+- Task and evidence: [first action and any shared sources]
+- Next: [owner and action]
+- Decision: pending
+
+## How to continue
+
+Read the latest agreement and task updates. Say who you assist, what is open and who decides. Flag conflicting evidence before acting. Append dated updates with the task ID, author, evidence, status and next owner. Preserve earlier entries and distinguish proposals from approvals. If you cannot edit, return a draft for the maintainer.
+
+Record each agreement change with its revision, date, human approver and summary.
